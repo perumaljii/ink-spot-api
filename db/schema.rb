@@ -25,7 +25,7 @@ ActiveRecord::Schema[8.0].define(version: 2025_03_09_054357) do
     t.string "first_name"
     t.string "last_name"
     t.string "nick_name"
-    t.datetime "dob"
+    t.date "dob"
     t.string "jti", null: false
     t.index ["email"], name: "index_users_on_email", unique: true
     t.index ["jti"], name: "index_users_on_jti", unique: true

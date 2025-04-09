@@ -15,6 +15,12 @@ Rails.application.routes.draw do
     sessions: 'api/users/sessions',
     registrations: 'api/users/registrations'
   }
+
+  namespace :api do
+    #TODO: UserProfileRoutes
+    get 'user_profile' => 'users/profile#index'
+    patch 'update_user_profile' => 'users/profile#update_user_profile'
+  end
   
   # Render dynamic PWA files from app/views/pwa/* (remember to link manifest in application.html.erb)
   # get "manifest" => "rails/pwa#manifest", as: :pwa_manifest
