@@ -3,12 +3,12 @@ class Api::Users::ProfileController < ApplicationController
 
 
   def index
-    render json: UserSerializer.new(current_user).serializable_hash
+    render json: UserProfileSerializer.new(current_user).serializable_hash
   end
 
   def update_user_profile
     if current_user.update(user_params)
-      render json: UserSerializer.new(current_user).serializable_hash
+      render json: UserProfileSerializer.new(current_user).serializable_hash
     else
       render json: {message: "Something Went Wrong!"}, status: :unprocessable_entity
     end

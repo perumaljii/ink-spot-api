@@ -20,6 +20,8 @@ Rails.application.routes.draw do
     #TODO: UserProfileRoutes
     get 'user_profile' => 'users/profile#index'
     patch 'update_user_profile' => 'users/profile#update_user_profile'
+    #TODO: CRUD Route for Blog Posts
+    resources :blog_posts
   end
   
   # Render dynamic PWA files from app/views/pwa/* (remember to link manifest in application.html.erb)
