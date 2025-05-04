@@ -20,6 +20,7 @@ Rails.application.routes.draw do
     #TODO: UserProfileRoutes
     get 'user_profile' => 'users/profile#index'
     patch 'update_user_profile' => 'users/profile#update_user_profile'
+    get 'category_lists' => 'common#category_list'
     #TODO: CRUD Route for Blog Posts
     resources :blog_posts
   end
