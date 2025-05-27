@@ -23,6 +23,11 @@ Rails.application.routes.draw do
     get 'category_lists' => 'common#category_list'
     #TODO: CRUD Route for Blog Posts
     resources :blog_posts
+
+    #Todo: followers
+    post 'create_follower' => 'followers#create_follower'
+    delete 'destroy_following' => 'followers#destroy_following'
+
   end
   
   # Render dynamic PWA files from app/views/pwa/* (remember to link manifest in application.html.erb)
